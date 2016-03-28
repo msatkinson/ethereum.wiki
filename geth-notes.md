@@ -1,5 +1,6 @@
 ###Getting Started with geth on the TEST-NET
-#####Start a Node 
+geth can be used to start a node:
     ./geth --testnet
-#####Run the geth Console
-    ./geth --testnet console
+The Ethereum Wallet and the geth JavaScript REPL console can be run side by side, attached to the node.
+    ./Ethereum-Wallet
+    ./geth --testnet attach

@@ -1,4 +1,4 @@
-###Getting Started with geth on the TEST-NET
+###Getting Started with geth
 geth can be used to start a node:
 
     $ ./geth --testnet

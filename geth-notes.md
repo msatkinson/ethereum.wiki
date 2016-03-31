@@ -1,3 +1,6 @@
+###Download
+Downloads are available from the go-ethereum git-hub site including version [1.3.5](https://github.com/ethereum/go-ethereum/releases/tag/v1.3.5)
+
 ###Getting Started with geth
 geth can be used to start a node:
 

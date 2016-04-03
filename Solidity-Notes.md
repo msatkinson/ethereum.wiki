@@ -4,7 +4,7 @@ The first iteration is not expected to express the most efficient ways to get th
 ###Running Solc
 Download the latest nodejs tarball and install solc: ```npm install solc``` then start ```node``` to access the REPL.
 ###Write the 'greeter' Contract
-Use the Solc browser app to write your contract, the app provides basic 
+Use the Solc browser app to write your contract, the app provides syntax highlighting and **automatically** creates the JavaScript needed to deploy a contract. The JavaScript is available from the *Web3 Deploy* text box available from the right hand pane. 
 ###Load the 'greeter' Contract Source
 Create a nodejs module for importing the contract source:
 ```

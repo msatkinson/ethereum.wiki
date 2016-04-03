@@ -1,0 +1,29 @@
+##First Iteration
+###Introduction
+The first iteration is not expected to express the most efficient ways to get things done. It's a journal of exploration, describing of parts of the Ethereum toolset with a bias towards understanding the command line interfaces.
+###Running Solc
+Download the latest nodejs tarball and install solc: ```npm install solc``` then start ```node``` to access the REPL.
+###Write the 'greeter' Contract
+Use the Solc browser app to write your contract, the app provides basic 
+###Load the 'greeter' Contract Source
+Create a nodejs module for importing the contract source:
+```
+//node.js only exposes module.exports as part of it's require behavior
+module.exports = {
+  /*
+    usage:
+    npm install solc
+    var solc = require('solc')
+    var greeter = require('./greeter.compile.js')
+    var compiledGreeter = solc.compile(greeter.source())
+    var fs = require('fs')
+    var writer = fs.createWriteStream('./greeter.object.js')
+    writer.write(JSON.stringify(comiledGreeter))
+    writer.close()
+  */
+  source: function () { 
+    return 'contract mortal { address owner; function mortal() {owner = msg.sender;} function kill() { if(msg.sender == owner) suicide(owner); } } contract greeter is mortal { string message; function greeter(string _message) public { message = _message;} function greet() constant returns (string) {return message;} }';
+  }
+};
+```
+Load the source into the REPL ```var greeter = require('./greeter.js')```

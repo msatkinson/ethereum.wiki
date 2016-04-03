@@ -39,5 +39,6 @@ The ```compiledGreeter``` contains 2 contracts:
 2. ```compiledGreeter.contracts.greeter```
 ###Deploying a Contract
 The ```compiledGreeter``` provides all the variables needed to deploy the contract using the ```web3``` API.
-Unfortunately, the ```web3``` API is not provided as part of the ```solc npm``` package. The `solc`` browser helps bridge the gap but it would be useful to be able to deploy contracts from ```solc```
-1. ```var mortalContract = web3.eth.contract(compiledGreeter.contracts.mortal.interface())```
+Unfortunately, the ```web3``` API is not provided as part of the ```solc npm``` package. The ```solc``` browser helps bridge the gap but it would be useful to be able to deploy contracts from ```solc```:
+
+```var mortalContract = web3.eth.contract(compiledGreeter.contracts.mortal.interface())```

@@ -6,3 +6,7 @@ There a 2 types of accounts:
 
 ####The ABI
 Every call to a contract function is compiled into transaction data. The compiled transaction data is known as the  ABI. 
+
+####RLP
+
+Recursive Length Prefix encoding. The serialization algorithm.

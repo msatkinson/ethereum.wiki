@@ -39,5 +39,8 @@ The ```compiledGreeter``` contains 2 contracts:
 ###Deploying a Contract
 The ```compiledGreeter``` provides all the variables needed to deploy the contract using the ```web3``` API.
 Unfortunately, the ```web3``` API is not provided as part of the ```solc npm``` package. The ```solc``` browser helps bridge the gap but it would be useful to be able to deploy contracts from ```solc```:
+s
+####Update: Combining the solc and web3 APIs in a single session
+The [[Solidity: Second Iteration]] shows how nodejs can be used to work with the solc and web3 apis. The following geth notes also require exploring: <https://github.com/ethereum/go-ethereum/wiki/Contract-Tutorial#linking-your-compiler-in-geth>
 
 ```var mortalContract = web3.eth.contract(compiledGreeter.contracts.mortal.interface())```

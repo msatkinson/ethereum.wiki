@@ -7,4 +7,5 @@ A journal of activity recording my adventures with Ethereum.
 * [[Mining ether using the TEST-NET]]
 * [[geth notes]]
 * [[Solidity: First Iteration]]
+* [[Solidity: Second Iteration]]
 * [[Protocol Notes]]

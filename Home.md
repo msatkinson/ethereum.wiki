@@ -9,3 +9,4 @@ A journal of activity recording my adventures with Ethereum.
 * [[Solidity: First Iteration]]
 * [[Solidity: Second Iteration]]
 * [[Protocol Notes]]
+* [[Projects]]

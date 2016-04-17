@@ -18,3 +18,4 @@ The proposed solution to this challenge is to obtain the public key for each ven
 ######Aside: Internet Identity for Individuals
 * https://onename.com/msatkinson
 * https://keybase.io/: Mapping your identity tor your public keys
+* [Ethereum: Creating an Account from an Existing Private Key](https://github.com/ethereum/go-ethereum/wiki/Managing-your-accounts#creating-an-account-by-importing-a-private-key)

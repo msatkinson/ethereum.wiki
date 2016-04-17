@@ -5,6 +5,7 @@
 * Identity: How should my preferred list of energy suppliers be identified?
 
 #####Challenge: Identity
+
 The proposed solution to this challenge is to obtain the public key for each vendor from their associated website digital certificate.
 
 *Example: http://flowenergy.co.uk*
@@ -14,4 +15,6 @@ The proposed solution to this challenge is to obtain the public key for each ven
 ######Using Solidity to Verify the `msg` Senders' Public Key 
 *TODO*
 
-
+######Aside: Internet Identity for Individuals
+* https://onename.com/msatkinson
+* https://keybase.io/: Mapping your identity tor your public keys

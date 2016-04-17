@@ -1,0 +1,8 @@
+Capturing notes related to the development of Distributed Applications and Single Page Web Applications
+
+##Useful Links
+* [Ethereum Web3 JavaScript API](https://github.com/ethereum/wiki/wiki/JavaScript-API#web3js-api-reference)
+* [Distributed Apps using Meteor](https://github.com/ethereum/wiki/wiki/Dapp-using-Meteor)
+  * [Accessing a Geth Node using CORS](https://github.com/ethereum/wiki/wiki/Dapp-using-Meteor#connect-your-%C3%90app)
+* [Cross Origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
+* Decentralised Data Distribution [swarm](https://github.com/ethereum/go-ethereum/wiki/Swarm---distributed-preimage-archive)/[IPFS](https://ipfs.io/)

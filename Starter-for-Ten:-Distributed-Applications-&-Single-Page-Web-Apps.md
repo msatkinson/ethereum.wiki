@@ -1,6 +1,7 @@
 Capturing notes related to the development of Distributed Applications and Single Page Web Applications
 
 ##Useful Links
+* [Ethereum DApp Developer Resources](https://github.com/ethereum/wiki/wiki/Dapp-Developer-Resources)
 * [Ethereum Web3 JavaScript API](https://github.com/ethereum/wiki/wiki/JavaScript-API#web3js-api-reference)
 * [Distributed Apps using Meteor](https://github.com/ethereum/wiki/wiki/Dapp-using-Meteor)
   * [Accessing a Geth Node using CORS](https://github.com/ethereum/wiki/wiki/Dapp-using-Meteor#connect-your-%C3%90app)

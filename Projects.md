@@ -1,2 +1,2 @@
 * [[Vendor Relationship Management: Utilities]]
-* [[Starter for Ten: Single Page Web Applications]]
+* [[Starter for Ten: Distributed Applications & Single Page Web Apps]]

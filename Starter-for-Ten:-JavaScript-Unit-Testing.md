@@ -5,9 +5,10 @@ links and rough notes as I explore JavaScript Unit Testing approaches and framew
   * The first version: TinyTest for Meteor packages  
    [`meteor create --package <package name>`](http://docs.meteor.com/#/full/meteorcreate)  
    [`meteor test-packages`](http://docs.meteor.com/#/full/meteortestpackages)  
-  * 
 * Meteor Testing using Jasmine
   * https://github.com/xolvio/meteor-jasmine
   * [Documentation](https://meteor-testing.readme.io/docs)
   * http://www.webtempest.com/meteor-js-testing 
+* Meteor Test Driven Development using `Larka` and phantomjs(http://www.sitepoint.com/test-driven-development-with-meteor/)
+  * I appreciated the [link to a discussion](https://trello.com/c/BQ3gu0no/12-official-testing-framework) on the 'official' Meteor testing framework
 

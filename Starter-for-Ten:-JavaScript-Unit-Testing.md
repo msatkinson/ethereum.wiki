@@ -7,10 +7,12 @@ links and rough notes as I explore JavaScript Unit Testing approaches and framew
     Lazy load everything apart from test files, use the test files to selectively import behaviour under test  
     Provides pluggable [driver package](http://guide.meteor.com/testing.html#driver-packages) support  
     Mocha is [recommended](http://guide.meteor.com/testing.html#mocha)  
-    * The first version: TinyTest for Meteor packages  
-     [writing unit tests with tinytest](https://github.com/clinical-meteor/cookbook/blob/master/cookbook/writing.unit.tests.md)  
-     [`meteor create --package <package name>`](http://docs.meteor.com/#/full/meteorcreate)  
-     [`meteor test-packages`](http://docs.meteor.com/#/full/meteortestpackages)  
+      "[practicalmeteor:mocha](https://atmospherejs.com/practicalmeteor/mocha): Write package tests with mocha and run them in the browser or from the command line with spacejam."  
+      [Package testing to the command line console with spacejam](https://atmospherejs.com/practicalmeteor/mocha#package-testing-with-meteor-test-packages)
+* The first version: TinyTest for Meteor packages  
+  [writing unit tests with tinytest](https://github.com/clinical-meteor/cookbook/blob/master/cookbook/writing.unit.tests.md)  
+  [`meteor create --package <package name>`](http://docs.meteor.com/#/full/meteorcreate)  
+  [`meteor test-packages`](http://docs.meteor.com/#/full/meteortestpackages)  
 * Meteor Configuration
   * [`package.js` v's `package.json`](http://stackoverflow.com/a/15864286)
   * `package.json` `nodejs` `npm` configuration

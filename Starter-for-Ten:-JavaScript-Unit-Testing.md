@@ -3,10 +3,14 @@ links and rough notes as I explore JavaScript Unit Testing approaches and framew
 
 * Meteor Testing 
   * [The Official Guide (1.3)](http://guide.meteor.com/testing.html)
-  * The first version: TinyTest for Meteor packages  
-   [writing unit tests with tinytest](https://github.com/clinical-meteor/cookbook/blob/master/cookbook/writing.unit.tests.md)  
-   [`meteor create --package <package name>`](http://docs.meteor.com/#/full/meteorcreate)  
-   [`meteor test-packages`](http://docs.meteor.com/#/full/meteortestpackages)  
+  * [`meteor test`](http://guide.meteor.com/testing.html)  
+    Lazy load everything apart from test files, use the test files to selectively import behaviour under test  
+    Provides pluggable [driver package](http://guide.meteor.com/testing.html#driver-packages) support  
+    Mocha is [recommended](http://guide.meteor.com/testing.html#mocha)  
+    * The first version: TinyTest for Meteor packages  
+     [writing unit tests with tinytest](https://github.com/clinical-meteor/cookbook/blob/master/cookbook/writing.unit.tests.md)  
+     [`meteor create --package <package name>`](http://docs.meteor.com/#/full/meteorcreate)  
+     [`meteor test-packages`](http://docs.meteor.com/#/full/meteortestpackages)  
 * Meteor Configuration
   * [`package.js` v's `package.json`](http://stackoverflow.com/a/15864286)
   * `package.json` `nodejs` `npm` configuration

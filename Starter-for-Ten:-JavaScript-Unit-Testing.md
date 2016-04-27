@@ -8,6 +8,7 @@ links and rough notes as I explore JavaScript Unit Testing approaches and framew
     [`meteor create`](http://docs.meteor.com/#/full/meteorcreate)  
 * Meteor Testing 
   * The first version: TinyTest for Meteor packages  
+   [writing unit tests with tinytest](https://github.com/clinical-meteor/cookbook/blob/master/cookbook/writing.unit.tests.md)  
    [`meteor create --package <package name>`](http://docs.meteor.com/#/full/meteorcreate)  
    [`meteor test-packages`](http://docs.meteor.com/#/full/meteortestpackages)  
 * Meteor Testing using Jasmine

@@ -1,16 +1,17 @@
 #Work In Progress
 links and rough notes as I explore JavaScript Unit Testing approaches and frameworks
 
+* Meteor Testing 
+  * [The Official Guide (1.3)](http://guide.meteor.com/testing.html)
+  * The first version: TinyTest for Meteor packages  
+   [writing unit tests with tinytest](https://github.com/clinical-meteor/cookbook/blob/master/cookbook/writing.unit.tests.md)  
+   [`meteor create --package <package name>`](http://docs.meteor.com/#/full/meteorcreate)  
+   [`meteor test-packages`](http://docs.meteor.com/#/full/meteortestpackages)  
 * Meteor Configuration
   * [`package.js` v's `package.json`](http://stackoverflow.com/a/15864286)
   * `package.json` `nodejs` `npm` configuration
   * `package.js` meteor package configuration, refer to:  
     [`meteor create`](http://docs.meteor.com/#/full/meteorcreate)  
-* Meteor Testing 
-  * The first version: TinyTest for Meteor packages  
-   [writing unit tests with tinytest](https://github.com/clinical-meteor/cookbook/blob/master/cookbook/writing.unit.tests.md)  
-   [`meteor create --package <package name>`](http://docs.meteor.com/#/full/meteorcreate)  
-   [`meteor test-packages`](http://docs.meteor.com/#/full/meteortestpackages)  
 * Meteor Testing using Jasmine
   * https://github.com/xolvio/meteor-jasmine
   * [Documentation](https://meteor-testing.readme.io/docs)

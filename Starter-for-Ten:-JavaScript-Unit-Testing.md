@@ -9,14 +9,20 @@ Links and rough notes as I explore JavaScript Unit Testing approaches and framew
     Mocha is [recommended](http://guide.meteor.com/testing.html#mocha)  
 
 ###[`meteor test-packages`](http://guide.meteor.com/writing-packages.html#testing)  
-  * "[practicalmeteor:mocha](https://atmospherejs.com/practicalmeteor/mocha): Write package tests with mocha and run them in the browser or from the command line with spacejam."  
-  * [Package testing to the command line console with spacejam](https://atmospherejs.com/practicalmeteor/mocha#package-testing-with-meteor-test-packages)  
-  * Example: `spacejam test-packages model`  
-    Note: use the package name, not the package path
-###The first version: TinyTest for Meteor packages  
+
+####TinyTest for Meteor packages  
   * [writing unit tests with tinytest](https://github.com/clinical-meteor/cookbook/blob/master/cookbook/writing.unit.tests.md)  
   * [`meteor create --package <package name>`](http://docs.meteor.com/#/full/meteorcreate)  
   [`meteor test-packages`](http://docs.meteor.com/#/full/meteortestpackages)  
+
+
+####Spacejam
+  * [Package testing to the command line console with spacejam](https://atmospherejs.com/practicalmeteor/mocha#package-testing-with-meteor-test-packages)  
+  * Example: `spacejam test-packages model`  
+    Note: use the package name, not the package path
+
+####[`practicalmeteor:mocha`](https://atmospherejs.com/practicalmeteor/mocha)  
+  "Write package tests with mocha and run them in the browser or from the command line with spacejam."  
 
 ###Meteor Configuration
  * [`package.js` v's `package.json`](http://stackoverflow.com/a/15864286)

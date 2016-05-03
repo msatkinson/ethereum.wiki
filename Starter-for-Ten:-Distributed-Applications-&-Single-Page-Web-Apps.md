@@ -9,4 +9,4 @@ Capturing notes related to the development of Distributed Applications and Singl
 * [Cross Origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
 * Decentralised Data Distribution [swarm](https://github.com/ethereum/go-ethereum/wiki/Swarm---distributed-preimage-archive)/[IPFS](https://ipfs.io/)
 * [Example Distributed Apps](https://github.com/ethereum/wiki/wiki/FAQ#where-can-i-find-example-%C3%90apps)
-  * [Eris](https://github.com/project-douglas/eris#introduction) proposes that each user runs the distributed app locally using ["localhost, docker or virtual machine"](https://github.com/project-douglas/eris#why)
+  * [Eris](https://github.com/project-douglas/eris#introduction) proposes that each user runs the distributed app locally using ["localhost, docker or virtual machine"](https://github.com/project-douglas/eris#why). Eris provides a Content Delivery Network implemented using the ethereum blockchain to publish application events.

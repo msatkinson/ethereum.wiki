@@ -23,6 +23,8 @@ Links and rough notes as I explore JavaScript Unit Testing approaches and framew
 
 ####[`practicalmeteor:mocha`](https://atmospherejs.com/practicalmeteor/mocha)  
   "Write package tests with mocha and run them in the browser or from the command line with spacejam."  
+ * _Unable to get mocha to test my package._ The following command line was used:  
+  `./node_modules/spacejam/bin/spacejam test-packages --driver-package=practicalmeteor:mocha-console-runner model`
 
 ###Meteor Configuration
  * [`package.js` v's `package.json`](http://stackoverflow.com/a/15864286)
@@ -38,4 +40,3 @@ Links and rough notes as I explore JavaScript Unit Testing approaches and framew
 
 ####Meteor Test Driven Development using `Larka` and phantomjs(http://www.sitepoint.com/test-driven-development-with-meteor/)
   * I appreciated the [link to a discussion](https://trello.com/c/BQ3gu0no/12-official-testing-framework) on the 'official' Meteor testing framework
-
